@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上海地图 - 渲染地物</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script> <!-- Axios -->
+  <script type="text/javascript">
+    window._AMapSecurityConfig = {
+      securityJsCode: "6162e71eb18337e1ab2591527ae7b403",
+    };
+  </script>
+  <script src="https://webapi.amap.com/maps?v=2.0&key=6d37ed9cb624633a820080760d3c53e3&plugin=AMap.AutoComplete,AMap.Geocoder"></script> <!-- 高德地图SDK -->
+</head>
+<body>
+  <!-- 控制面板 -->
+  <div id="controls">
+    <label for="start">起点地址:</label>
+    <input type="text" id="start" placeholder="请输入起点地址">
+    <button id="searchStart">查找起点</button>
+    <label for="end">终点地址:</label>
+    <input type="text" id="end" placeholder="请输入终点地址">
+    <button id="searchEnd">查找终点</button>
+    
+    <!-- 出行方式选择 -->
+    <label for="mode">出行方式:</label>
+    <select id="mode">
+      <option value="walking">步行</option>
+      <option value="cycling">骑行</option>
+      <option value="driving">驾车</option>
+      <option value="bus">公交</option>
+      <option value="subway">地铁</option>
+    </select>
+
+    <!-- 算法选择 -->
+    <label for="algorithm">算法:</label>
+    <select id="algorithm">
+      <option value="dijkstra">Dijkstra</option>
+      <option value="astar">单向A*</option>
+      <option value="bidirectional_astar">双向A*</option>
+    </select>
+    <!-- 选点和绘制多边形按钮 -->
+    <div id="mapControls">
+      <button id="selectPoints" title="选点" class="icon-button point-button"></button>
+      <button id="drawPolygon" title="绘制多边形" class="icon-button polygon-button"></button>
+    </div>
+    <button id="route">寻路</button>
+    <div class="route-buttons">
+      <button id="showRouteDetails">路线</button>
+      <button id="hideRouteDetails">隐藏</button>
+    </div>
+  </div>
+
+
+  <!-- 控制面板显示/隐藏按钮 -->
+  <div id="toggleControls"> >> </div>
+
+  <!-- 地图容器 -->
+  <div id="map"></div>
+
+  <script src="main.js"></script>  
+</body>
+</html>

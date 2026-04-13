@@ -1,0 +1,5 @@
+E:/C++/data_structure/mapproject/build/CMakeFiles/MapServer.dir
+E:/C++/data_structure/mapproject/build/CMakeFiles/package.dir
+E:/C++/data_structure/mapproject/build/CMakeFiles/package_source.dir
+E:/C++/data_structure/mapproject/build/CMakeFiles/edit_cache.dir
+E:/C++/data_structure/mapproject/build/CMakeFiles/rebuild_cache.dir

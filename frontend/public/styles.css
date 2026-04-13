@@ -1,0 +1,181 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+/* 控制面板样式 */
+#controls {
+  position: absolute;
+  z-index: 1000;
+  top: 50px; /* 控制面板下移一些 */
+  left: 40px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 250px;
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+/* 隐藏控制面板时 */
+#controls.hidden {
+  display: none; /* 隐藏控制面板 */
+}
+
+/* 控制面板的响应式设计 */
+@media (max-width: 600px) {
+  #controls {
+    width: 90%;
+    top: 20px;
+    left: 5%;
+  }
+
+  #controls label, #controls input, #controls button {
+    font-size: 13px;
+  }
+}
+
+/* 按钮区域样式 */
+#toggleControls {
+  position: absolute;
+  top: 37%; /* 居中显示 */
+  left: 0;
+  transform: translateY(-50%); /* 垂直居中 */
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1001;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  border-radius: 50%;
+  padding: 5px 10px;
+}
+
+#toggleControls:hover {
+  background-color: #4CAF50;
+}
+
+/* 控制面板内按钮样式 */
+#controls label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+
+#controls input[type="text"], #controls select {
+  width: calc(100% - 20px);
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+#controls button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* 选点和绘制多边形按钮样式 */
+#mapControls {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.icon-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: #fff;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.point-button::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background-color: black;
+  border-radius: 50%;
+}
+
+.polygon-button::before {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 20px solid black;
+}
+
+#controls button:hover {
+  background-color: #45a049;
+}
+
+/* 选择框样式 */
+#mode {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #f8f8f8;
+  font-size: 14px;
+  color: #333;
+}
+
+/* 路线按钮样式 */
+.route-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px; /* 增加按钮之间的间距 */
+}
+
+.route-buttons button {
+  width: 45%; /* 减少按钮宽度 */
+}
+
+/* 名称标记样式 */
+.name-label {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 60px 5px; /* 较小的填充适配缩放 */
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  font-size: 12px;
+  text-align: center;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  pointer-events: none; /* 确保标签不影响交互 */
+}

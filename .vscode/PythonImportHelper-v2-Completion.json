@@ -1,0 +1,499 @@
+[
+    {
+        "label": "glob",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "glob",
+        "description": "glob",
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "importPath": "glob",
+        "description": "glob",
+        "isExtraImport": true,
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "os",
+        "description": "os",
+        "isExtraImport": true,
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "name",
+        "importPath": "os",
+        "description": "os",
+        "isExtraImport": true,
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "os.path",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os.path",
+        "description": "os.path",
+        "detail": "os.path",
+        "documentation": {}
+    },
+    {
+        "label": "sep",
+        "importPath": "os.path",
+        "description": "os.path",
+        "isExtraImport": true,
+        "detail": "os.path",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "defaultdict",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "sys,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys.",
+        "description": "sys.",
+        "detail": "sys.",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "date",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "print_function",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "tarfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tarfile",
+        "description": "tarfile",
+        "detail": "tarfile",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zipfile",
+        "description": "zipfile",
+        "detail": "zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "dfs",
+        "kind": 2,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "def dfs(x):\n    \"\"\"Ensure all header files are visited.\"\"\"\n    visited[x] = True\n    for y in edges[x]:\n        if not visited[y]:\n            dfs(y)\n    order.append(x)\nfor header in headers:\n    if not visited[header]:\n        dfs(header)",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "header_path",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "header_path = sys.argv[1]\noutput_path = sys.argv[2]\nmiddlewares = [x.rsplit(sep, 1)[-1][:-2] for x in glob(pt.join(header_path, ('crow'+sep+'middlewares'+sep+'*.h*')))]\nwith open(header_path+'/../LICENSE', 'r') as file:\n    lsc = '/*' + file.read() + '*/'\nmiddlewares_actual = []\nif len(sys.argv) > 3:\n    opts, args = getopt.getopt(sys.argv[3:],\"i:e:\",[\"include=\",\"exclude=\"])\n    if (len(opts) > 1):\n        print(\"Error:Cannot simultaneously include and exclude middlewares.\")",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "output_path",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "output_path = sys.argv[2]\nmiddlewares = [x.rsplit(sep, 1)[-1][:-2] for x in glob(pt.join(header_path, ('crow'+sep+'middlewares'+sep+'*.h*')))]\nwith open(header_path+'/../LICENSE', 'r') as file:\n    lsc = '/*' + file.read() + '*/'\nmiddlewares_actual = []\nif len(sys.argv) > 3:\n    opts, args = getopt.getopt(sys.argv[3:],\"i:e:\",[\"include=\",\"exclude=\"])\n    if (len(opts) > 1):\n        print(\"Error:Cannot simultaneously include and exclude middlewares.\")\n        sys.exit(1)",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "middlewares",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "middlewares = [x.rsplit(sep, 1)[-1][:-2] for x in glob(pt.join(header_path, ('crow'+sep+'middlewares'+sep+'*.h*')))]\nwith open(header_path+'/../LICENSE', 'r') as file:\n    lsc = '/*' + file.read() + '*/'\nmiddlewares_actual = []\nif len(sys.argv) > 3:\n    opts, args = getopt.getopt(sys.argv[3:],\"i:e:\",[\"include=\",\"exclude=\"])\n    if (len(opts) > 1):\n        print(\"Error:Cannot simultaneously include and exclude middlewares.\")\n        sys.exit(1)\n    if (opts[0][0] in (\"-i\", \"--include\")):",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "middlewares_actual",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "middlewares_actual = []\nif len(sys.argv) > 3:\n    opts, args = getopt.getopt(sys.argv[3:],\"i:e:\",[\"include=\",\"exclude=\"])\n    if (len(opts) > 1):\n        print(\"Error:Cannot simultaneously include and exclude middlewares.\")\n        sys.exit(1)\n    if (opts[0][0] in (\"-i\", \"--include\")):\n        middleware_list = opts[0][1].split(',')\n        for item in middlewares:\n            if (item in middleware_list):",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "re_depends",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "re_depends = re.compile('^#include \\\"(.*)\\\"\\n', re.MULTILINE)\nre_pragma = re.compile('^(.*)#pragma once(.*)\\n', re.MULTILINE)\nheaders = [x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, '*.h*'))]\nheaders += ['crow'+sep + x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, 'crow'+sep+'*.h*'))]\nheaders += [('crow'+sep+'middlewares'+sep + x + '.h') for x in middlewares_actual]\nprint(headers)\nedges = defaultdict(list)\nfor header in headers:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    match = re_depends.findall(d)",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "re_pragma",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "re_pragma = re.compile('^(.*)#pragma once(.*)\\n', re.MULTILINE)\nheaders = [x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, '*.h*'))]\nheaders += ['crow'+sep + x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, 'crow'+sep+'*.h*'))]\nheaders += [('crow'+sep+'middlewares'+sep + x + '.h') for x in middlewares_actual]\nprint(headers)\nedges = defaultdict(list)\nfor header in headers:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    match = re_depends.findall(d)\n    for m in match:",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "headers",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "headers = [x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, '*.h*'))]\nheaders += ['crow'+sep + x.rsplit(sep, 1)[-1] for x in glob(pt.join(header_path, 'crow'+sep+'*.h*'))]\nheaders += [('crow'+sep+'middlewares'+sep + x + '.h') for x in middlewares_actual]\nprint(headers)\nedges = defaultdict(list)\nfor header in headers:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    match = re_depends.findall(d)\n    for m in match:\n        actual_m = m",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "edges",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "edges = defaultdict(list)\nfor header in headers:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    match = re_depends.findall(d)\n    for m in match:\n        actual_m = m\n        if (osname == 'nt'): #Windows\n            actual_m = m.replace('/', '\\\\')\n        # m should included before header\n        edges[actual_m].append(header)",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "visited",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "visited = defaultdict(bool)\norder = []\ndef dfs(x):\n    \"\"\"Ensure all header files are visited.\"\"\"\n    visited[x] = True\n    for y in edges[x]:\n        if not visited[y]:\n            dfs(y)\n    order.append(x)\nfor header in headers:",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "order",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "order = []\ndef dfs(x):\n    \"\"\"Ensure all header files are visited.\"\"\"\n    visited[x] = True\n    for y in edges[x]:\n        if not visited[y]:\n            dfs(y)\n    order.append(x)\nfor header in headers:\n    if not visited[header]:",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "order",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "order = order[::-1]\nfor x in edges:\n    print(x, edges[x])\nfor x in edges:\n    for y in edges[x]:\n        assert order.index(x) < order.index(y), 'cyclic include detected'\nprint(order)\nspdx_lsc = '// SPDX-License-Identifier: BSD-3-Clause AND ISC AND MIT'\nbuild = [spdx_lsc, lsc, '#pragma once']\nfor header in order:",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "spdx_lsc",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "spdx_lsc = '// SPDX-License-Identifier: BSD-3-Clause AND ISC AND MIT'\nbuild = [spdx_lsc, lsc, '#pragma once']\nfor header in order:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    d_no_depend = re_depends.sub(lambda x: '', d)\n    d_no_pragma = re_pragma.sub(lambda x: '', d_no_depend)\n    build.append(d_no_pragma)\n    #build.append('\\n')\nopen(output_path, 'w', encoding='UTF-8').write('\\n'.join(build))",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "build",
+        "kind": 5,
+        "importPath": "crow.scripts.merge_all",
+        "description": "crow.scripts.merge_all",
+        "peekOfCode": "build = [spdx_lsc, lsc, '#pragma once']\nfor header in order:\n    d = open(pt.join(header_path, header), encoding='UTF-8').read()\n    d_no_depend = re_depends.sub(lambda x: '', d)\n    d_no_pragma = re_pragma.sub(lambda x: '', d_no_depend)\n    build.append(d_no_pragma)\n    #build.append('\\n')\nopen(output_path, 'w', encoding='UTF-8').write('\\n'.join(build))",
+        "detail": "crow.scripts.merge_all",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "crow.scripts.nginx_mime2cpp",
+        "description": "crow.scripts.nginx_mime2cpp",
+        "peekOfCode": "def main():\n    outLines = []\n    outLines.append(\"// This file is generated from nginx/conf/mime.types using nginx_mime2cpp.py on \" + date.today().strftime('%Y-%m-%d') + \".\")\n    outLines.extend([\n        \"#include <unordered_map>\",\n        \"#include <string>\",\n        \"\",\n        \"namespace crow\",\n        \"{\",\n        tabspace + \"const std::unordered_map<std::string, std::string> mime_types{\"])",
+        "detail": "crow.scripts.nginx_mime2cpp",
+        "documentation": {}
+    },
+    {
+        "label": "mime_line_to_cpp",
+        "kind": 2,
+        "importPath": "crow.scripts.nginx_mime2cpp",
+        "description": "crow.scripts.nginx_mime2cpp",
+        "peekOfCode": "def mime_line_to_cpp(mlist):\n    #print(\"recieved: \" + str(mlist))\n    stringReturn = []\n    for i in range (len(mlist)):\n        if (mlist[i].endswith(\";\")):\n            mlist[i] = mlist[i][:-1]\n    for i in range (len(mlist)-1, 0, -1):\n        stringReturn.append(tabandahalfspace + \"{\\\"\" + mlist[i] + \"\\\", \\\"\" + mlist[0] + \"\\\"},\")\n    #print(\"created: \" + stringReturn)\n    return stringReturn",
+        "detail": "crow.scripts.nginx_mime2cpp",
+        "documentation": {}
+    },
+    {
+        "label": "tabspace",
+        "kind": 5,
+        "importPath": "crow.scripts.nginx_mime2cpp",
+        "description": "crow.scripts.nginx_mime2cpp",
+        "peekOfCode": "tabspace = \"    \"\ntabandahalfspace = \"      \"\ndef main():\n    outLines = []\n    outLines.append(\"// This file is generated from nginx/conf/mime.types using nginx_mime2cpp.py on \" + date.today().strftime('%Y-%m-%d') + \".\")\n    outLines.extend([\n        \"#include <unordered_map>\",\n        \"#include <string>\",\n        \"\",\n        \"namespace crow\",",
+        "detail": "crow.scripts.nginx_mime2cpp",
+        "documentation": {}
+    },
+    {
+        "label": "tabandahalfspace",
+        "kind": 5,
+        "importPath": "crow.scripts.nginx_mime2cpp",
+        "description": "crow.scripts.nginx_mime2cpp",
+        "peekOfCode": "tabandahalfspace = \"      \"\ndef main():\n    outLines = []\n    outLines.append(\"// This file is generated from nginx/conf/mime.types using nginx_mime2cpp.py on \" + date.today().strftime('%Y-%m-%d') + \".\")\n    outLines.extend([\n        \"#include <unordered_map>\",\n        \"#include <string>\",\n        \"\",\n        \"namespace crow\",\n        \"{\",",
+        "detail": "crow.scripts.nginx_mime2cpp",
+        "documentation": {}
+    },
+    {
+        "label": "read_file",
+        "kind": 2,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "def read_file(path, use_crlf):\n\twith open(path, 'rb') as file:\n\t\tdata = file.read()\n\tif b'\\0' not in data:\n\t\tdata = data.replace(b'\\r', b'')\n\t\tif use_crlf:\n\t\t\tdata = data.replace(b'\\n', b'\\r\\n')\n\treturn data\ndef write_zip(target, arcprefix, timestamp, sources):\n\twith zipfile.ZipFile(target, 'w') as archive:",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "write_zip",
+        "kind": 2,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "def write_zip(target, arcprefix, timestamp, sources):\n\twith zipfile.ZipFile(target, 'w') as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = True)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = zipfile.ZipInfo(path)\n\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "write_tar",
+        "kind": 2,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "def write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tdata",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\tdata = file.read()\n\tif b'\\0' not in data:\n\t\tdata = data.replace(b'\\r', b'')\n\t\tif use_crlf:\n\t\t\tdata = data.replace(b'\\n', b'\\r\\n')\n\treturn data\ndef write_zip(target, arcprefix, timestamp, sources):\n\twith zipfile.ZipFile(target, 'w') as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = True)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tdata",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\tdata = data.replace(b'\\r', b'')\n\t\tif use_crlf:\n\t\t\tdata = data.replace(b'\\n', b'\\r\\n')\n\treturn data\ndef write_zip(target, arcprefix, timestamp, sources):\n\twith zipfile.ZipFile(target, 'w') as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = True)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = zipfile.ZipInfo(path)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tdata",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tdata = data.replace(b'\\n', b'\\r\\n')\n\treturn data\ndef write_zip(target, arcprefix, timestamp, sources):\n\twith zipfile.ZipFile(target, 'w') as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = True)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = zipfile.ZipInfo(path)\n\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tdata",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tdata = read_file(source, use_crlf = True)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = zipfile.ZipInfo(path)\n\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tpath",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = zipfile.ZipInfo(path)\n\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo = zipfile.ZipInfo(path)\n\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo.date_time",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo.date_time = time.localtime(timestamp)\n\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo.compress_type",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo.compress_type = zipfile.ZIP_DEFLATED\n\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo.external_attr",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo.external_attr = 0o644 << 16\n\t\t\tarchive.writestr(info, data)\ndef write_tar(target, arcprefix, timestamp, sources, compression):\n\twith tarfile.open(target, 'w:' + compression) as archive:\n\t\tfor source in sorted(sources):\n\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tdata",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tdata = read_file(source, use_crlf = False)\n\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:\n\traise RuntimeError('Usage: python archive.py <target> <archive prefix> <timestamp> <source files>')\ntarget, arcprefix, timestamp = sys.argv[1:4]\nsources = sys.argv[4:]",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tpath",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tpath = os.path.join(arcprefix, source)\n\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:\n\traise RuntimeError('Usage: python archive.py <target> <archive prefix> <timestamp> <source files>')\ntarget, arcprefix, timestamp = sys.argv[1:4]\nsources = sys.argv[4:]\n# tarfile._Stream._init_write_gz always writes current time to gzip header",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo = tarfile.TarInfo(path)\n\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:\n\traise RuntimeError('Usage: python archive.py <target> <archive prefix> <timestamp> <source files>')\ntarget, arcprefix, timestamp = sys.argv[1:4]\nsources = sys.argv[4:]\n# tarfile._Stream._init_write_gz always writes current time to gzip header\ntime.time = lambda: timestamp",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo.size",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo.size = len(data)\n\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:\n\traise RuntimeError('Usage: python archive.py <target> <archive prefix> <timestamp> <source files>')\ntarget, arcprefix, timestamp = sys.argv[1:4]\nsources = sys.argv[4:]\n# tarfile._Stream._init_write_gz always writes current time to gzip header\ntime.time = lambda: timestamp\nif target.endswith('.zip'):",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tinfo.mtime",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "\t\t\tinfo.mtime = timestamp\n\t\t\tarchive.addfile(info, io.BytesIO(data))\nif len(sys.argv) < 5:\n\traise RuntimeError('Usage: python archive.py <target> <archive prefix> <timestamp> <source files>')\ntarget, arcprefix, timestamp = sys.argv[1:4]\nsources = sys.argv[4:]\n# tarfile._Stream._init_write_gz always writes current time to gzip header\ntime.time = lambda: timestamp\nif target.endswith('.zip'):\n\twrite_zip(target, arcprefix, int(timestamp), sources)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "sources",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "sources = sys.argv[4:]\n# tarfile._Stream._init_write_gz always writes current time to gzip header\ntime.time = lambda: timestamp\nif target.endswith('.zip'):\n\twrite_zip(target, arcprefix, int(timestamp), sources)\nelif target.endswith('.tar.gz') or target.endswith('.tar.bz2'):\n\twrite_tar(target, arcprefix, int(timestamp), sources, compression = os.path.splitext(target)[1][1:])\nelse:\n\traise NotImplementedError('File type not supported: ' + target)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    },
+    {
+        "label": "time.time",
+        "kind": 5,
+        "importPath": "pugixml.scripts.archive",
+        "description": "pugixml.scripts.archive",
+        "peekOfCode": "time.time = lambda: timestamp\nif target.endswith('.zip'):\n\twrite_zip(target, arcprefix, int(timestamp), sources)\nelif target.endswith('.tar.gz') or target.endswith('.tar.bz2'):\n\twrite_tar(target, arcprefix, int(timestamp), sources, compression = os.path.splitext(target)[1][1:])\nelse:\n\traise NotImplementedError('File type not supported: ' + target)",
+        "detail": "pugixml.scripts.archive",
+        "documentation": {}
+    }
+]

@@ -1,0 +1,44 @@
+[
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\main.cpp.obj -c E:\\C++\\data_structure\\mapproject\\main.cpp",
+  "file": "E:/C++/data_structure/mapproject/main.cpp",
+  "output": "CMakeFiles/MapServer.dir/main.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\distance.cpp.obj -c E:\\C++\\data_structure\\mapproject\\distance.cpp",
+  "file": "E:/C++/data_structure/mapproject/distance.cpp",
+  "output": "CMakeFiles/MapServer.dir/distance.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\graph.cpp.obj -c E:\\C++\\data_structure\\mapproject\\graph.cpp",
+  "file": "E:/C++/data_structure/mapproject/graph.cpp",
+  "output": "CMakeFiles/MapServer.dir/graph.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\osm_parser.cpp.obj -c E:\\C++\\data_structure\\mapproject\\osm_parser.cpp",
+  "file": "E:/C++/data_structure/mapproject/osm_parser.cpp",
+  "output": "CMakeFiles/MapServer.dir/osm_parser.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\quadtree.cpp.obj -c E:\\C++\\data_structure\\mapproject\\quadtree.cpp",
+  "file": "E:/C++/data_structure/mapproject/quadtree.cpp",
+  "output": "CMakeFiles/MapServer.dir/quadtree.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\subwaygraph.cpp.obj -c E:\\C++\\data_structure\\mapproject\\subwaygraph.cpp",
+  "file": "E:/C++/data_structure/mapproject/subwaygraph.cpp",
+  "output": "CMakeFiles/MapServer.dir/subwaygraph.cpp.obj"
+},
+{
+  "directory": "E:/C++/data_structure/mapproject/build",
+  "command": "E:\\mingw64\\bin\\g++.exe  @CMakeFiles/MapServer.dir/includes_CXX.rsp -g -O0 -Wall -g -ggdb -std=gnu++17 -o CMakeFiles\\MapServer.dir\\busgraph.cpp.obj -c E:\\C++\\data_structure\\mapproject\\busgraph.cpp",
+  "file": "E:/C++/data_structure/mapproject/busgraph.cpp",
+  "output": "CMakeFiles/MapServer.dir/busgraph.cpp.obj"
+}
+]
